@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=06B6D4&center=true&vCenter=true&width=620&lines=Full-stack+%26+AI+product+engineer;Offline-first+·+real-time+·+edge+ML;6+years+·+open+to+senior+remote+roles" alt="typing" />
+  <img src="./typing.svg" alt="Full-stack & AI product engineer" />
 </p>
 
 ---
