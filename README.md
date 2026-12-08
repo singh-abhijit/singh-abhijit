@@ -16,4 +16,4 @@ I build **AI-powered product systems end to end** — from offline-capable React
 
 **Currently learning:** Rust, Svelte, Kubernetes
 
-📫 itzabhijits@gmail.com · [LinkedIn](ADD_URL) · [Portfolio](ADD_URL)
+📫 itzabhijits@gmail.com · [LinkedIn](https://www.linkedin.com/in/singh-abhijit/) · [Portfolio](https://abhijit-singh.vercel.app/)
